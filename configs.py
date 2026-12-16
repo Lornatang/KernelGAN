@@ -38,7 +38,7 @@ class Config:
         self.parser.add_argument('--gpu_id', type=int, default=0, help='gpu id number')
 
         # Kernel post processing
-        self.parser.add_argument('--n_filtering', type=float, default=40, help='Filtering small values of the kernel')
+        self.parser.add_argument('--n_filtering', type=int, default=40, help='Filtering small values of the kernel')
 
         # ZSSR configuration
         self.parser.add_argument('--do_ZSSR', action='store_true', help='when activated - ZSSR is not performed')

@@ -41,7 +41,7 @@ class DataGenerator(Dataset):
         top, left = self.get_top_left(size, for_g, idx)
         crop_im = self.input_image[top:top + size, left:left + size, :]
         if not for_g:  # Add noise to the image for d
-            crop_im += np.random.randn(*crop_im.shape) / 255.0
+            crop_im = crop_im + np.random.randn(*crop_im.shape) / 255.0
         return im2tensor(crop_im)
 
     def make_list_of_crop_indices(self, conf):
